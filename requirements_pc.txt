@@ -1,0 +1,8 @@
+# PC / 服务器（模块1 数据 + 模块2 训练）
+torch>=2.1
+transformers>=4.46
+peft>=0.13
+numpy
+Pillow
+matplotlib
+# ROS2 相关随系统 apt 安装（rclpy/rosbag2_py/rosidl_runtime_py），勿用 pip

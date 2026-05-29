@@ -1,0 +1,6 @@
+# Jetson（模块3 推理 + 模块4 实验）
+# tensorrt 随 JetPack 预装，勿 pip 安装
+pycuda
+numpy
+Pillow
+psutil
